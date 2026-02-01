@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Vaish 💖</title>
+
+<style>
+ body{
+  margin:0;
+  font-family: "Georgia", serif;
+  background: linear-gradient(to bottom, #fdecef, #ffffff);
+  color:#333;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+
+  .container{
+    max-width:650px;
+    margin:auto;
+    padding:70px 25px;
+    text-align:center;
+    position:relative;
+    z-index:2;
+  }
+
+  .line{
+    opacity:0;
+    transform:translateY(20px);
+    transition:all 1.2s ease;
+    margin:24px 0;
+    font-size:1.25rem;
+  }
+
+  .line.show{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+  .name{
+    font-size:1.7rem;
+    font-weight:bold;
+    color:#c94f7c;
+  }
+
+  .photo{
+    opacity:0;
+    margin:35px auto;
+    transition:opacity 1.5s ease;
+  }
+
+  .photo.show{
+    opacity:1;
+  }
+
+  .photo img{
+    width:230px;
+    border-radius:20px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+  }
+
+  .heart{
+    font-size:2.2rem;
+    margin-top:30px;
+  }
+
+  /* 🌸 flowers */
+  .flower{
+    position:fixed;
+    top:-10%;
+    font-size:22px;
+    opacity:0.6;
+    animation:fall linear infinite;
+    z-index:1;
+  }
+
+  @keyframes fall{
+    0%{transform:translateY(-10vh);}
+    100%{transform:translateY(110vh);}
+  }
+</style>
+</head>
+
+<body>
+
+<!-- 🎶 romantic music -->
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_0c8a5e44c1.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🌸 flowers -->
+<div class="flower" style="left:5%;animation-duration:16s;">🌸</div>
+<div class="flower" style="left:18%;animation-duration:20s;">🌷</div>
+<div class="flower" style="left:35%;animation-duration:18s;">🌹</div>
+<div class="flower" style="left:55%;animation-duration:22s;">🌼</div>
+<div class="flower" style="left:75%;animation-duration:19s;">🌸</div>
+<div class="flower" style="left:90%;animation-duration:24s;">🌷</div>
+
+<div class="container">
+
+  <div class="line">Hey Vaish… 🌷</div>
+  <div class="line">Just stay here for a moment.</div>
+  <div class="line">There’s something my heart wanted to say.</div>
+
+  <div class="line">It’s Valentine’s Day.</div>
+  <div class="line">And somehow,</div>
+  <div class="line">you were the first thought that felt right.</div>
+
+  <div class="line">Some people arrive quietly,</div>
+  <div class="line">but end up meaning more than they ever realise.</div>
+
+  <div class="line name">Vaish, you are that person.</div>
+
+  <div class="photo">
+    <img src="vaish.jpg" alt="Vaish">
+  </div>
+
+  <div class="line">There’s something about you —</div>
+  <div class="line">the way you exist,</div>
+  <div class="line">that makes moments softer</div>
+  <div class="line">and days a little brighter.</div>
+
+  <div class="line">You matter to me.</div>
+  <div class="line">Truly.</div>
+
+  <div class="line">So this is my quiet, honest way of saying…</div>
+  <div class="line">Happy Valentine’s Day 💖</div>
+
+  <div class="line heart">🤍</div>
+
+</div>
+
+<script>
+  const lines = document.querySelectorAll(".line");
+  const photo = document.querySelector(".photo");
+
+  lines.forEach((line, index) => {
+    setTimeout(() => {
+      line.classList.add("show");
+
+      if(line.classList.contains("name")){
+        setTimeout(()=>{ photo.classList.add("show"); }, 1200);
+      }
+    }, index * 1300);
+  });
+</script>
+
+</body>
+</html>
